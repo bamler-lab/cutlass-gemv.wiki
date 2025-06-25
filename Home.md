@@ -8,5 +8,6 @@ cmake .. -DCUTLASS_NVCC_ARCHS='75;80'          # 80 for A100 and 75 for 2080TI
 make test_unit -j                         # this takes a while
 ```
 
-To allocate an interactive session on an A100 using:
+To allocate an interactive session on an A100 use:
+
 `srun --job-name "InteractiveJob" --partition=a100-galvani --ntasks=1 --nodes=1 --gres=gpu:1 --time 1:00:00 --pty bash`
