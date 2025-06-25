@@ -4,7 +4,7 @@ to install cutlass on the galvani cluster for an A100 (adapted from [here](https
 ```export CUDACXX=/usr/local/cuda/bin/nvcc
 git clone https://github.com/NVIDIA/cutlass.git
 mkdir build && cd build
-cmake .. -DCUTLASS_NVCC_ARCHS=80          # 80 for A100
+cmake .. -DCUTLASS_NVCC_ARCHS='75;80'          # 80 for A100 and 75 for 2080TI
 make test_unit -j                         # this takes a while
 ```
 
