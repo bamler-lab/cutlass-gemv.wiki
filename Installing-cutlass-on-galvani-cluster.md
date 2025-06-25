@@ -4,7 +4,7 @@ git clone https://github.com/NVIDIA/cutlass.git
 export CUDACXX=${CUDA_INSTALL_PATH}/bin/nvcc
 mkdir build && cd build
 cmake .. -DCUTLASS_NVCC_ARCHS='75;80'          # 80 for A100 and 75 for 2080TI
-make test_unit -j                         # this takes a while
+make test_unit -j8                         # this takes a while
 ```
 
 To allocate an interactive session on an A100 use:
