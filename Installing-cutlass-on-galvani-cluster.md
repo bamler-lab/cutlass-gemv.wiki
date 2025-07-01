@@ -1,6 +1,7 @@
 to install cutlass on the galvani cluster for an A100 (adapted from [here](https://github.com/NVIDIA/cutlass/?tab=readme-ov-file#building-cutlass)) run:
 ```
 git clone https://github.com/NVIDIA/cutlass.git
+cd cutlass
 export CUDA_INSTALL_PATH=/usr/local/cuda
 export CUDACXX=$CUDA_INSTALL_PATH/bin/nvcc
 mkdir build && cd build
