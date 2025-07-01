@@ -1,7 +1,8 @@
 to install cutlass on the galvani cluster for an A100 (adapted from [here](https://github.com/NVIDIA/cutlass/?tab=readme-ov-file#building-cutlass)) run:
-```export CUDACXX=/usr/local/cuda/bin/nvcc
+```
 git clone https://github.com/NVIDIA/cutlass.git
-export CUDACXX=${CUDA_INSTALL_PATH}/bin/nvcc
+export CUDA_INSTALL_PATH=/usr/local/cuda
+export CUDACXX=$CUDA_INSTALL_PATH/bin/nvcc
 mkdir build && cd build
 cmake .. -DCUTLASS_NVCC_ARCHS='75;80' -DCUTLASS_LIBRARY_KERNELS=cutlass_tensorop_s*gemm_s8*     # NVCC_ARCHS: 80 for A100 and 75 for 2080TI, only compiles gemm_s8 kernels!
 make test_unit -j8                         # this takes a while
