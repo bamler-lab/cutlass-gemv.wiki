@@ -1,3 +1,4 @@
+# C++ CUTLASS
 to install cutlass on the galvani cluster for an A100 (adapted from [here](https://github.com/NVIDIA/cutlass/?tab=readme-ov-file#building-cutlass)) run:
 ```
 cd $WORK
@@ -21,3 +22,7 @@ then benchmark on an example problem by running `./cutlass_profiler` in `cutlass
 
 To compile your own cutlass code, keep in mind that the nvidia compiler `nvcc` is hidden in `/usr/local/cuda/bin/nvcc` and not globablly available. To compile use 
 ```/usr/local/cuda/bin/nvcc --std=c++17 -I$WORK/cutlass/tools/util/include -I$WORK/cutlass/include ../file.cu -o output``` 
+ ### `nsys` to profile `pytorch` kernels:
+use `/usr/local/bin/nsys profile --stats=true --force-overwrite true python example.py` to measure latencies of torch kernels
+# Python Cutlass DSL
+python **3.12** is required (not 3.11). Then install using `pip install nvidia-cutlass-dsl`.
