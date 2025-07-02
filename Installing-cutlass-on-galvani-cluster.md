@@ -17,7 +17,9 @@ To allocate an interactive session on an A100 use:
 
 then benchmark on an example problem by running `./cutlass_profiler` in `cutlass/build/tools/profiler` folder:
 ```
-./tools/profiler/cutlass_profiler --kernels=cutlass_tensorop_s*gemm_s8* --enable-best-kernel-for-fixed-shape --m=4096 --k=4096 --n=1 --batch_count=300 --sort-results-flops-per-sec --dist=gaussian,mean:0,stdev:3 
+cd tools profiler
+make -j8 # this takes a while too
+./cutlass_profiler --kernels=cutlass_tensorop_s*gemm_s8* --enable-best-kernel-for-fixed-shape --m=4096 --k=4096 --n=1 --batch_count=300 --sort-results-flops-per-sec --dist=gaussian,mean:0,stdev:3 
 ```
 
 To compile your own cutlass code, keep in mind that the nvidia compiler `nvcc` is hidden in `/usr/local/cuda/bin/nvcc` and not globablly available. To compile use 
