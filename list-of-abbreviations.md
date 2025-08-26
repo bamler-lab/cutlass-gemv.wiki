@@ -4,3 +4,9 @@
 - [**Cuda Graphs**](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#cuda-graphs): defines a sequence of kernel calls, host functions or memcpys which can be recorded via streams. Recorded graphs have reduced overhead for calling kernels.
 - [**HBM** high bandwidth memory](https://en.wikipedia.org/wiki/High_Bandwidth_Memory): memory interface between host and device (current version is HBM3E)
 - [**MLIR** Multi-Level Intermediate Representation](https://en.wikipedia.org/wiki/MLIR_(software))
+
+### Hardware components of the GPU
+- **GPCs** GPU processing clusters have multiple
+- **TPCs** texture processing clusters have multiple
+- **SMs** streaming multiprocessors, have multiple sub-partitions (Warp Scheduler, Register File, Execution Units/Pipelines/Cores)
+- **subpartitions** on a SMs get assigned a **pool** of warps (16 on Volta, 8 on Turing)
