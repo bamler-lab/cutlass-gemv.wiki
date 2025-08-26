@@ -6,7 +6,7 @@
 - [**MLIR** Multi-Level Intermediate Representation](https://en.wikipedia.org/wiki/MLIR_(software))
 
 ### Hardware components of the GPU
-- **GPCs** GPU processing clusters have multiple
-- **TPCs** texture processing clusters have multiple
+- **GPCs** GPU processing clusters consists of multiple TPCs
+- **TPCs** texture processing clusters consists of multiple SMs
 - **SMs** streaming multiprocessors, have multiple sub-partitions (Warp Scheduler, Register File, Execution Units/Pipelines/Cores)
 - **subpartitions** on a SMs get assigned a **pool** of warps (16 on Volta, 8 on Turing)
