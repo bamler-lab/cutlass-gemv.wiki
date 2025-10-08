@@ -11,24 +11,22 @@
   - Add the following to `.vscode/launch.json`:
 
     ```json
-        {
-            "version": "0.2.0",
-            "configurations": [
-        {
-            "version": "0.2.0",
-            "configurations": [
-                {
-                    "name": "CUDA Nsight Debug",
-                    "type": "cuda-gdb",
-                    "request": "launch",
-                    "program": "${workspaceFolder}/my-executable",
-                    "args": [],
-                    "stopAtEntry": false,
-                    "cwd": "${workspaceFolder}",
-                    "cudaDebuggerPath": "/usr/local/cuda/bin/cuda-gdb"
-                }
-            ]
-        }
+
+    {
+        "version": "0.2.0",
+        "configurations": [
+            {
+                "name": "CUDA Nsight Debug",
+                "type": "cuda-gdb",
+                "request": "launch",
+                "program": "${workspaceFolder}/my-executable",
+                "args": [],
+                "stopAtEntry": false,
+                "cwd": "${workspaceFolder}",
+                "cudaDebuggerPath": "/usr/local/cuda/bin/cuda-gdb"
+            }
+        ]
+    }
     ```
 
   - build with debug symbols: `nvcc` flags `-g -G -O0`
