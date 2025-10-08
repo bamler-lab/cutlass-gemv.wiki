@@ -1,0 +1,5 @@
+- make `nvcc` available: `export CUDA_INSTALL_PATH=/usr/local/cuda`
+- use a slightly less outdated C++ host compiler (which supports C++ 20 with the `-std=c++20` flag): `source scl_source enable gcc-toolset-11`
+  - (use `scl list-collections` to see which versions are available)
+  - (use `gcc --version` to check installed version)
+- See also: [[Installing cutlass on galvani cluster]]
