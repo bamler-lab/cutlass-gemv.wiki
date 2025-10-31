@@ -1,4 +1,4 @@
-- make `nvcc` available: `export CUDA_INSTALL_PATH=/usr/local/cuda`
+- make `nvcc` available: `export PATH="/usr/local/cuda/bin:$PATH"`
 - use a slightly less outdated C++ host compiler (which supports C++ 20 with the `-std=c++20` flag): `source scl_source enable gcc-toolset-11`
   - (use `scl list-collections` to see which versions are available)
   - (use `gcc --version` to check installed version)
